@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover"
+  />
+  <meta name="theme-color" content="#05010a" />
+  <title>Just Us ❤️</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="background-gradient"></div>
+  <div class="heart-overlay"></div>
+  <div class="petals" aria-hidden="true">
+    <span class="petal">🌸</span>
+    <span class="petal">🌺</span>
+    <span class="petal">💐</span>
+    <span class="petal">🌸</span>
+    <span class="petal">🌺</span>
+    <span class="petal">🌹</span>
+    <span class="petal">🌸</span>
+    <span class="petal">🌺</span>
+    <span class="petal">💐</span>
+    <span class="petal">🌹</span>
+  </div>
+
+  <main class="app">
+    <section class="card">
+      <div class="step-indicator" id="step-indicator">Step 0 / 7</div>
+      <div class="content" id="content">
+        <!-- Filled by JS -->
+      </div>
+      <div class="actions">
+        <button id="hover-tease-btn" class="btn primary hidden">
+          Continue… if you dare 😌
+        </button>
+        <button id="next-btn" class="btn primary hidden">
+          Continue
+        </button>
+      </div>
+    </section>
+
+    <section class="audio-section">
+      <div class="audio-text">
+        Our song:
+      </div>
+      <audio id="bg-music" controls preload="auto">
+        <source src="WhatsApp Audio 2026-02-13 at 4.53.02 PM (1).mpeg" type="audio/mpeg" />
+        Your browser does not support the audio element.
+      </audio>
+      <p class="audio-note">
+        When you tap through this, the song will start. You can also play or pause it here.
+      </p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
